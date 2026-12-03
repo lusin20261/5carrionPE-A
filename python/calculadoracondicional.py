@@ -9,7 +9,9 @@ while True:
     print("b) RESTA DE YUPILANDIA")
     print("c) MULTIPLICACION DE LOS 67")
     print("d) DIVICION DE LOS MINIONS 67")
-    print("e) SALIR DE LA CALCULADORA DE LOS MEJORES EXITOSOS")
+    print("e) POTENCIAM PAPU")
+    print("f) RADICACION PAPU")
+    print("g) SALIR DE LA CALCULADORA DE LOS MEJORES EXITOSOS")
     print("---------------------------------------------------")
 
     opcion = input("ELIGE UNA OPCION DE LOS PAPUS:")
@@ -45,13 +47,25 @@ while True:
         print("el resultado de la divicion es: ",num1/num2)
 
     elif opcion == "e":
-        print("GRACIAS POR ENTRAR A LA CALCULADORA YUPILANDIA XD")
+        num1 = input("ingresa el primer numero: ")
+        num1 = int(num1)
+        num2 = input("ingrasa el segundo numero: ")
+        num2 = int(num2)
+        print("el tresultado es: ",num1**num2)
+
+    elif opcion == "f":
+        num1 = input("ingresa el primer numero: ")
+        num1 = int(num1)
+        num2 = input("ingresa el segundo numero: ")
+        num2 = int(num2)
+        print("el resultado es: ",num1**(1/num2))
+
+    elif opcion == "g":
+        print("gracias por estar en la calculadora papu")
         break
 
     else:
-        print("opcion incorrecta intenta de nuevo papu")
+        print("opcion incorrecta JAJAJASJAJAAJ")
 
-
-print("===========================================================")
-print("GRACIAS POR ENTRAR A MI CALCULADORA DE LOS PAPUS YUPILANDIA")
-print("=========================================================== ")
+print("gracias por su preferencia a la calculadora")
+print("---------------------------------------------------------------")
